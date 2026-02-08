@@ -1,0 +1,11 @@
+Janith_dbt_project1:
+  outputs:
+    dev:
+      catalog: dbt_tutorial_dev
+      host: dbc-13adb690-9b44.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/7a9db559bceb3877
+      schema: default
+      threads: 1
+      token: dapie0aebf9ed5ef9865dfd1a2ffe33243e9
+      type: databricks
+  target: dev
