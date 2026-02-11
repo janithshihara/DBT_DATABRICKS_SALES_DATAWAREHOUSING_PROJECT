@@ -6,6 +6,6 @@ Janith_dbt_project1:
       http_path: /sql/1.0/warehouses/7a9db559bceb3877
       schema: default
       threads: 1
-      token: dapi58d6550a1928e7dacb00bcf1480fc3a0
+      token: dapic7e08ef1cdd6f2ba96d99a32e9db5512
       type: databricks
   target: dev
